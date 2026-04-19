@@ -1,0 +1,14 @@
+{
+  "name": "date-test",
+  "version": "1.0.0",
+  "description": "Testing JS->Python bridge and a date diff utility that accepts ZonedDateTime or Instant",
+  "main": "dateDiff.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "@js-joda/core": "^5.6.3",
+    "@js-joda/timezone": "^2.21.2"
+  }
+}
